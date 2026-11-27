@@ -1,0 +1,851 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form14.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form22.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form22.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form25.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form25.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form24.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form24.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|d:\\all varsity\\c# slide\\finnal project\\waste management and recycle system\\project  start 2\\project  start\\project  start\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form12.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form16.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form25.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form25.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form24.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form24.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\project  start\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DD69E45-53CA-4BDC-9BD9-25AD09602DE9}|PROJECT  START\\PROJECT  START.csproj|solutionrelative:project  start\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\App.config",
+              "RelativeDocumentMoniker": "PROJECT  START\\App.config",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\App.config",
+              "RelativeToolTip": "PROJECT  START\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-01-20T23:49:31.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form22.Designer.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form22.Designer.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form22.Designer.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form22.Designer.cs",
+              "RelativeToolTip": "PROJECT  START\\Form22.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:52:37.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Form25.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form25.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form25.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form25.cs",
+              "RelativeToolTip": "PROJECT  START\\Form25.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAvwEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:57:54.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form25.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form25.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form25.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form25.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form25.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:49:35.216Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Form24.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form24.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form24.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form24.cs",
+              "RelativeToolTip": "PROJECT  START\\Form24.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:57:06.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form24.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form24.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form24.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form24.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form24.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:49:28.428Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Form23.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form23.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form23.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form23.cs",
+              "RelativeToolTip": "PROJECT  START\\Form23.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADgv1MAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:54:04.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Form23.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form23.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form23.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form23.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:49:10.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Form22.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form22.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form22.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form22.cs",
+              "RelativeToolTip": "PROJECT  START\\Form22.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:53:36.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Form22.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form22.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form22.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form22.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:48:58.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Form21.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form21.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form21.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form21.cs",
+              "RelativeToolTip": "PROJECT  START\\Form21.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T16:02:13.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Form21.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form21.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form21.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form21.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T15:58:10.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form20.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form20.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form20.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form20.cs",
+              "RelativeToolTip": "PROJECT  START\\Form20.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAnwCUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T16:17:25.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Form20.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form20.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form20.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form20.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form20.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T15:56:42.653Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Form19.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form19.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form19.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form19.cs",
+              "RelativeToolTip": "PROJECT  START\\Form19.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAArwGkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T13:21:42.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form19.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form19.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form19.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form19.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form19.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T13:15:50.853Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Form18.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form18.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form18.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form18.cs",
+              "RelativeToolTip": "PROJECT  START\\Form18.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T13:21:00.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Form18.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form18.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form18.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form18.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T13:15:40.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Program.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Program.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Program.cs",
+              "RelativeToolTip": "PROJECT  START\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T15:23:38.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form17.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form17.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form17.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form17.cs",
+              "RelativeToolTip": "PROJECT  START\\Form17.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowDcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T17:18:39.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Form17.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form17.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form17.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form17.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T17:15:23.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Form16.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form16.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form16.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form16.cs",
+              "RelativeToolTip": "PROJECT  START\\Form16.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAAAHIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T14:48:11.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form16.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form16.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form16.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form16.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form16.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T14:43:55.1Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Form15.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form15.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form15.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form15.cs",
+              "RelativeToolTip": "PROJECT  START\\Form15.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T14:40:28.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form15.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form15.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form15.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form15.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form15.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T14:01:06.566Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form14.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form14.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form14.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form14.cs",
+              "RelativeToolTip": "PROJECT  START\\Form14.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAIAwwIwAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T13:40:18.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form14.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form14.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form14.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form14.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form14.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T13:36:32.497Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form13.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form13.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form13.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form13.cs",
+              "RelativeToolTip": "PROJECT  START\\Form13.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAUwCgBAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T13:39:28.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form13.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form13.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form13.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form13.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form13.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T13:33:23.01Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Form12.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form12.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form12.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form12.cs",
+              "RelativeToolTip": "PROJECT  START\\Form12.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T13:06:08.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form12.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form12.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form12.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form12.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T12:21:44.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form11.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form11.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form11.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form11.cs",
+              "RelativeToolTip": "PROJECT  START\\Form11.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBcAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T04:02:05.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form11.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form11.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form11.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form11.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T15:58:41.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form10.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form10.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form10.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form10.cs",
+              "RelativeToolTip": "PROJECT  START\\Form10.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T16:02:14.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form10.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form10.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form10.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form10.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T15:53:20.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Form9.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form9.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form9.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form9.cs",
+              "RelativeToolTip": "PROJECT  START\\Form9.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAArwG8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-13T18:34:45.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Form9.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form9.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form9.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form9.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-13T17:17:44.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Form8.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form8.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form8.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form8.cs",
+              "RelativeToolTip": "PROJECT  START\\Form8.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-13T15:45:10.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form8.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form8.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form8.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T17:19:02.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Form7.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form7.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form7.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form7.cs",
+              "RelativeToolTip": "PROJECT  START\\Form7.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T16:23:54.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form7.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form7.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form7.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T15:33:12.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form6.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form6.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form6.cs",
+              "RelativeToolTip": "PROJECT  START\\Form6.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAcwJIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T09:17:08.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form6.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form6.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T15:08:31.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form5.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form5.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form5.cs",
+              "RelativeToolTip": "PROJECT  START\\Form5.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T15:07:00.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form5.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form5.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T05:55:41.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form4.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form4.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form4.cs",
+              "RelativeToolTip": "PROJECT  START\\Form4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-12T05:54:20.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form4.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form4.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T18:34:39.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form3.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form3.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form3.cs",
+              "RelativeToolTip": "PROJECT  START\\Form3.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-11T15:28:25.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form3.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form3.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T08:27:12.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form2.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form2.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form2.cs",
+              "RelativeToolTip": "PROJECT  START\\Form2.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T16:18:07.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form2.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form2.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form2.cs [Design]",
+              "RelativeToolTip": "PROJECT  START\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T15:57:34.594Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form1.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form1.cs",
+              "ToolTip": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form1.cs",
+              "RelativeToolTip": "PROJECT  START\\Form1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T18:10:08.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\all varsity\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form1.cs",
+              "RelativeDocumentMoniker": "PROJECT  START\\Form1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\c# slide\\FINNAL PROJECT\\WASTE MANAGEMENT AND RECYCLE SYSTEM\\PROJECT  START 2\\PROJECT  START\\PROJECT  START\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T17:09:28.948Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
